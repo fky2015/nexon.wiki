@@ -1,5 +1,5 @@
 Welcome to the Nexon wiki!
-## What is Nexon?
+# What is Nexon?
 
 Nexon is a Notion-powered blog template built with Next.js and Vercel. It let you focus on writing with Notion without having to worry about 
  the build, SEO, metrics, and styles underneath.
@@ -13,7 +13,7 @@ The Goal of Nexon:
 3. Add custom features (to bring a better blogging experience) that may not be suitable to merge into upstream.
 
 
-## What's the relationship between Nexon and Starter Kit
+# What's the relationship between Nexon and Starter Kit
 
 I'm a big fan of Starter Kit. However, I often want to add some features.
 So I make Nexon and share it with you.
