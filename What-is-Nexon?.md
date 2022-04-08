@@ -20,5 +20,4 @@ So I make Nexon and share it with you.
 
 
 TODO: 
-- motivation for this project
 - add links
