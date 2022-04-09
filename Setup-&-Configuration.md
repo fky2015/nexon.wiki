@@ -8,6 +8,10 @@ It's a good start to read [Starter Kit's README][StarterKit].
 
 In this section, the wiki will explain to you every optional config and the way to use them.
 
+## Google Analytics Support 
+
+Just set `NEXT_PUBLIC_GA_ID` in your Vercel settings.
+
 ## How to change the number of columns on the gallery view? [#17](https://github.com/fky2015/nexon/issues/17)
 
 The max number of columns of gallery view is defined in `notion.css`:
