@@ -12,7 +12,7 @@ In this section, the wiki will explain to you every optional config and the way 
 
 Just set `NEXT_PUBLIC_GA_ID` in your Vercel settings.
 
-## Giscus comment system
+## Giscus Comment Support
 
 1. Take a few minutes to walk through this [configuration helper](https://giscus.app/)
 2. Copy the fields generated into `site.config.ts`.
