@@ -26,7 +26,3 @@ Besides all features that Starter Kit has, Nexon also provides:
 
 I'm a big fan of Starter Kit. However, I often want to add some features.
 So I make Nexon and share it with you.
-
-
-TODO: 
-- add links
