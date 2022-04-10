@@ -17,6 +17,9 @@ Just set `NEXT_PUBLIC_GA_ID` in your Vercel settings.
 1. Take a few minutes to walk through this [configuration helper](https://giscus.app/)
 2. Copy the fields generated into `site.config.ts`.
 
+<img src="https://user-images.githubusercontent.com/16451516/162601326-b7c703bf-1c22-45b1-b921-3118070366c5.png" width="500"/> <img src="https://user-images.githubusercontent.com/16451516/162601328-c7c1d19b-2860-4fb9-aa49-0b3a6fa00501.png" width= "500" />
+
+
 ## How to change the number of columns on the gallery view? [#17](https://github.com/fky2015/nexon/issues/17)
 
 The max number of columns of gallery view is defined in `notion.css`:
@@ -31,9 +34,5 @@ The max number of columns of gallery view is defined in `notion.css`:
 
 `$NUMBER` indicates the number of columns. You may change the number you want.
 
-
-
-
-// TODO
 
 [StarterKit]: https://github.com/transitive-bullshit/nextjs-notion-starter-kit
