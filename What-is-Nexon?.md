@@ -15,12 +15,15 @@ The Goal of Nexon:
 ## Extra features provided by Nexon:
 
 Besides all features that Starter Kit has, Nexon also provides:
-
+- [Tags page](https://nexon-demo.vercel.app/tags/nodejs) (ported from [Starter Kit's deploy branch](https://github.com/transitive-bullshit/nextjs-notion-starter-kit/tree/transitive-bullshit))
 - Google Analytics Support
 - RSS generation (`/feed.xml`)
 - Embedded Github comments via [Giscus](https://github.com/giscus/giscus) 
 - Improved Sitemap support with `lastmod` tag
-- Override metadata with page properties
+- Override metadata with page properties (useful if you've imported an article into Notion and want to override `created time` or `updated time`)
+
+**Some minor discrepancies** between Nexon and Starter Kit:
+- CSS ([Nexon's demo](https://nexon-demo.vercel.app), [Starter Kit's demo](https://nextjs-notion-starter-kit.transitivebullsh.it/))
 
 # What's the relationship between Nexon and Starter Kit
 
