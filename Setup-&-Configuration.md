@@ -19,6 +19,11 @@ Just set `NEXT_PUBLIC_GA_ID` in your Vercel settings.
 
 <img src="https://user-images.githubusercontent.com/16451516/162601326-b7c703bf-1c22-45b1-b921-3118070366c5.png" width="500"/> <img src="https://user-images.githubusercontent.com/16451516/162601328-c7c1d19b-2860-4fb9-aa49-0b3a6fa00501.png" width= "500" />
 
+## Override CreatedTime / LastEditedTime
+
+Let's say you use the property `Publish` to indicate when the post is published. Maybe because you imported some posts from your old blog so metadata on the Notion page won't reflect to real publish date anymore. Or you just want to have full control.
+
+However, when generating an RSS feed, the system will default use metadata on the Notion page. So you can override it by specifying `OverrideCreatedTime: "Publish"` in `site.config.ts`.
 
 ## How to change the number of columns on the gallery view? [#17](https://github.com/fky2015/nexon/issues/17)
 
