@@ -1,8 +1,8 @@
 # Minimal Setup
 
 **Please note that Nexon is compatible with [Starter Kit][StarterKit].**
-
-It would be a good start to read [Starter Kit's README][StarterKit] first.
+ 
+It would be a good start to read [Starter Kit's README][StarterKit] first (Instead of [Starter Kit][StarterKit], just fork from this repo).
 
 # Optional Settings
 
