@@ -4,6 +4,16 @@
  
 It would be a good start to read [Starter Kit's README][StarterKit] first (Instead of [Starter Kit][StarterKit], just fork from this repo).
 
+1. Fork/clone this repo
+2. Change a few values in [site.config.ts](https://github.com/fky2015/nexon/blob/main/site.config.ts)
+3. `yarn install`
+4. `yarn dev` to test locally
+5. `npm deploy` to deploy to Vercel.
+
+## Keep Updated
+
+Sync from the [Nexon's main branch](https://github.com/fky2015/nexon)  from time to time (or set up an auto pull action).
+
 # Optional Settings
 
 In this section, the wiki will explain to you every optional config and the way to use them.
