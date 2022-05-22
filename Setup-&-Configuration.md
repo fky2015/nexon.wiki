@@ -7,8 +7,10 @@ It would be a good start to read [Starter Kit's README][StarterKit] first (Inste
 1. Fork/clone this repo
 2. Change a few values in [site.config.ts](https://github.com/fky2015/nexon/blob/main/site.config.ts)
 3. `yarn install`
-4. `yarn dev` to test locally
-5. `npm deploy` to deploy to Vercel.
+4. `yarn dev` to test locally (optional)
+5. `yarn deploy` to deploy to Vercel
+
+_If you deploy this template manually to Vercel, then you can skip steps 3-5._
 
 ## Keep Updated
 
